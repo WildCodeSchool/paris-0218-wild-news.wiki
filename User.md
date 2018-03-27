@@ -10,5 +10,6 @@
   - lastPosts : `array` of `post`
   - lastComments : `array` of `comment` 
   - favCategory : `array` of `category`
+  - admin : `boolean`
 
 
