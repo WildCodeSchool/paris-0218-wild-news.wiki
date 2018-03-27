@@ -5,7 +5,7 @@
   - createdAt : `timestamp`
   - firstName : `string`
   - lastName : `string`
-  - avatar : `image`
+  - image : `string`
   - favPosts : `array` of `post` 
   - favCategory : `array` of `category`
   - admin : `boolean`
