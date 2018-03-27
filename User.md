@@ -1,14 +1,12 @@
+  - id : "value"
   - username : `string`
   - email : `string`
   - password : `string`
   - createdAt : `timestamp`
-  - first_name : `string`
-  - last_name : `string`
+  - firstName : `string`
+  - lastName : `string`
   - avatar : `image`
-  - score : `value`
-  - savedPosts : `array` of `post`
-  - lastPosts : `array` of `post`
-  - lastComments : `array` of `comment` 
+  - favPosts : `array` of `post` 
   - favCategory : `array` of `category`
   - admin : `boolean`
 
