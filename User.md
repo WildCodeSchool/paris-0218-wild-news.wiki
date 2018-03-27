@@ -8,5 +8,7 @@
   - karma : `value`
   - savedPosts : `array` of `post`
   - lastPosts : `array` of `post`
-  - lastComments : `array` of `comment`
+  - lastComments : `array` of `comment` 
+  - favCategory : `array` of `category`
+
 
