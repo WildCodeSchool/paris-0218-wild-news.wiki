@@ -1,3 +1,4 @@
+- id : `value`
 - author : `string` of `user.username`
 - score : `value`
 - comment : `string`
