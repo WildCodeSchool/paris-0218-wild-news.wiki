@@ -1,5 +1,5 @@
 - id : `value`
 - author : `string` of `user.id`
-- comment : `string`
+- text : `string`
 - parentCommentId : `value`
 
