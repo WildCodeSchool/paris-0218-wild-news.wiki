@@ -1,4 +1,4 @@
-- id : `string` 
+- title : `string`
 - createdAt : `timestamp` 
 - score : `value` 
 - textPost : `string` 
