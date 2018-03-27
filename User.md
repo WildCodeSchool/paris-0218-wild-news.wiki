@@ -5,7 +5,7 @@
   - first_name : `string`
   - last_name : `string`
   - avatar : `picture`
-  - karma : `value`
+  - score : `value`
   - savedPosts : `array` of `post`
   - lastPosts : `array` of `post`
   - lastComments : `array` of `comment` 
