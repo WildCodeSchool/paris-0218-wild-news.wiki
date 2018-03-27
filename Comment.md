@@ -1,7 +1,5 @@
 - id : `value`
-- author : `string` of `user.username`
-- score : `value`
+- author : `string` of `user.id`
 - comment : `string`
-- childComment : `string`
-- numberOfChild : `value`
+- parentCommentId : `value`
 
