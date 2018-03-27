@@ -1,5 +1,4 @@
 - id : `value`
 - title : `string`
 - text : `string`
-- subscriberCount : `value`
 - image : `string`
