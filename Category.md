@@ -1,0 +1,5 @@
+- id : `value`
+- title : `string`
+- description : `string`
+- subscriber : `value`
+- catImg : `img`
