@@ -1,0 +1,4 @@
+  - username : `string`
+  - email : `string`
+  - password : `string`
+  - create_time : `timestamp`
