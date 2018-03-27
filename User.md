@@ -4,7 +4,7 @@
   - createdAt : `timestamp`
   - first_name : `string`
   - last_name : `string`
-  - avatar : `picture`
+  - avatar : `img`
   - score : `value`
   - savedPosts : `array` of `post`
   - lastPosts : `array` of `post`
