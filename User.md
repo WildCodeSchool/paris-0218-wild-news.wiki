@@ -2,3 +2,11 @@
   - email : `string`
   - password : `string`
   - create_time : `timestamp`
+  - first_name : `string`
+  - last_name : `string`
+  - avatar : `picture`
+  - karma : `value`
+  - saved_posts : `array` of `post`
+  - last_posts : `array` of `post`
+  - last_comments : `array` of `comment`
+
