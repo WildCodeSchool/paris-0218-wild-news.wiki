@@ -2,4 +2,6 @@ Welcome to the paris-0218-wild-news wiki!
 
 # Data Models
 
+- [User](https://github.com/WildCodeSchool/paris-0218-wild-news/wiki/User)
+
 
