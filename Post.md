@@ -1,9 +1,9 @@
 - id : `string` 
 - createdAt : `timestamp` 
 - score : `value` 
-- text_post : `string` 
-- post_img : `img` 
-- post_link : `string`
-- post_title : `string`
+- textPost : `string` 
+- postImg : `img` 
+- postLink : `string`
+- postTitle : `string`
 - author: `string` of `user.username`
 
