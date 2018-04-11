@@ -1,4 +1,5 @@
   - id : `value`
+  - connection : `boolean`
   - username : `string`
   - email : `string`
   - password : `string`
