@@ -1,0 +1,2 @@
+- userId : `value`
+- postId: `value`
